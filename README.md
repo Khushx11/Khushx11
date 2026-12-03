@@ -1,6 +1,6 @@
 # Khush Bhavin Maru
 
-I’m a Master of Artificial Intelligence and Machine Learning student at Adelaide University. I build applied ML systems in Python, with held-out evaluations, interactive demos and tools for reviewing model outputs.
+I’m a Master of Artificial Intelligence and Machine Learning student at Adelaide University (Australia). I build applied ML systems in Python, with held-out evaluations, interactive demos and tools for reviewing model outputs.
 
 ## Featured projects
 
