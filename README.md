@@ -12,15 +12,15 @@ Streams microphone audio through a FastAPI WebSocket to an environmental sound m
 
 ### Structured Invoice Extraction and Review · OCR with human review
 
-Trace invoice fields to the source page, correct values and approve JSON or CSV exports. The full-record benchmark uses fictional invoices. Separate experiments measure amount extraction on real invoices. A follow-up review replay on three real invoices is available in the [validation pull request](https://github.com/Khushx11/structured-invoice-extraction/pull/4).
+Trace invoice fields to the source page, correct values and approve JSON or CSV exports. The full-record benchmark uses fictional invoices. Separate experiments measure amount extraction on real invoices. A follow-up review replay on three real invoices is available in the [validation pull request](https://github.com/Khushx11/StructuredInvoiceExtraction/pull/4).
 
-[Reviewer demo](https://github.com/Khushx11/structured-invoice-extraction#try-the-fictional-demo) · [External data and results](https://github.com/Khushx11/structured-invoice-extraction/blob/main/docs/external-data.md) · [Browser and export checks](https://github.com/Khushx11/structured-invoice-extraction/actions/workflows/checks.yml)
+[Reviewer demo](https://github.com/Khushx11/StructuredInvoiceExtraction#try-the-fictional-demo) · [External data and results](https://github.com/Khushx11/StructuredInvoiceExtraction/blob/main/docs/external-data.md) · [Browser and export checks](https://github.com/Khushx11/StructuredInvoiceExtraction/actions/workflows/checks.yml)
 
 ### Traffic Signal Queue Estimator · Fixed-camera vehicle tracking
 
 Estimates lane-level queues from fixed-camera video and surfaces uncertain counts and occlusion. A separate Jackson Hole pilot returned six estimates on nine labelled samples from one lane. Each estimate undercounted by one vehicle, and the model abstained on the other three. Full-cycle accuracy remains open.
 
-[Local demo and setup](https://github.com/Khushx11/traffic-signal-queue-estimator#guided-replay) · [Held-out pilot and results](https://github.com/Khushx11/traffic-signal-queue-estimator/pull/2)
+[Local demo and setup](https://github.com/Khushx11/TrafficSignalQueueEstimator#guided-replay) · [Held-out pilot and results](https://github.com/Khushx11/TrafficSignalQueueEstimator/pull/2)
 
 ## Publication
 
@@ -30,7 +30,7 @@ Khush Maru (first author), Nevil Parekh, Hardik Patel, Vaishali Wadhe and Moinud
 
 ## More project work
 
-- **Forecasting and data tools.** [Retail Discount Response](https://github.com/Khushx11/retail-discount-response) studies retrospective fashion sales forecasting. [DataInsightKit](https://github.com/Khushx11/datainsightkit-python) profiles CSV data and reports quality checks, distributions and correlations.
-- **Reliability and streaming ML.** [MNIST](https://github.com/Khushx11/mnist-classification-and-clustering) evaluates calibration and abstention under corruption. [NumCompute](https://github.com/Khushx11/numcompute-penguins-streaming) tests a streaming workflow on Palmer Penguins.
-- **Text and handwriting.** [Twitter Sentiment Analysis](https://github.com/Khushx11/twitter-sentiment-analysis) compares TweetEval classifiers. [Handwritten Inventory Digitiser](https://github.com/Khushx11/handwritten-inventory-digitiser) connects recognition results to source cells for review.
-- **Multimodal disaster analysis.** [Disaster Image Classifier](https://github.com/Khushx11/disaster-image-classifier) compares image, text and fusion models on CrisisMMD. The fixed late-fusion baseline scored **0.7651 mean macro-F1** across seven held-out disaster events.
+- **Forecasting and data tools.** [Retail Discount Response](https://github.com/Khushx11/RetailDiscountResponse) studies retrospective fashion sales forecasting. [DataInsightKit](https://github.com/Khushx11/DataInsightKit) profiles CSV data and reports quality checks, distributions and correlations.
+- **Reliability and streaming ML.** [MNIST](https://github.com/Khushx11/MNISTClassificationAndClustering) evaluates calibration and abstention under corruption. [NumCompute](https://github.com/Khushx11/NumComputePenguinsStreaming) tests a streaming workflow on Palmer Penguins.
+- **Text and handwriting.** [Twitter Sentiment Analysis](https://github.com/Khushx11/TwitterSentimentAnalysis) compares TweetEval classifiers. [Handwritten Inventory Digitiser](https://github.com/Khushx11/HandwrittenInventoryDigitiser) connects recognition results to source cells for review.
+- **Multimodal disaster analysis.** [Disaster Image Classifier](https://github.com/Khushx11/DisasterImageClassifier) compares image, text and fusion models on CrisisMMD. The fixed late-fusion baseline scored **0.7651 mean macro-F1** across seven held-out disaster events.
