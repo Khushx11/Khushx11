@@ -16,11 +16,12 @@ Trace invoice fields to the source page, correct values and approve JSON or CSV 
 
 [Reviewer demo](https://github.com/Khushx11/StructuredInvoiceExtraction#try-the-fictional-demo) · [External data and results](https://github.com/Khushx11/StructuredInvoiceExtraction/blob/main/docs/external-data.md) · [Browser and export checks](https://github.com/Khushx11/StructuredInvoiceExtraction/actions/workflows/checks.yml)
 
-### Traffic Signal Queue Estimator · Fixed-camera vehicle tracking
+### Traffic Signal Queue Estimator · Live computer vision and signal simulation
 
-Estimates lane-level queues from fixed-camera video and surfaces uncertain counts and occlusion. A separate Jackson Hole pilot returned six estimates on nine labelled samples from one lane. Each estimate undercounted by one vehicle, and the model abstained on the other three. Full-cycle accuracy remains open.
+Uses YOLO and ByteTrack to monitor vehicle queues across simultaneous camera views and detect waiting pedestrians in configured zones. I connected an iPhone and an Android phone to the live monitor. The Peachtree policy benchmark uses observed vehicle entries and a chronological holdout. Full-cycle queue accuracy and site calibration remain open.
 
-[Local demo and setup](https://github.com/Khushx11/TrafficSignalQueueEstimator#guided-replay) · [Held-out pilot and results](https://github.com/Khushx11/TrafficSignalQueueEstimator/pull/2)
+[Live monitor setup](https://github.com/Khushx11/TrafficSignalQueueEstimator/tree/live-camera-monitor#live-monitor) · [Captioned replay demo](https://github.com/Khushx11/TrafficSignalQueueEstimator#guided-replay) · [Policy results](https://github.com/Khushx11/TrafficSignalQueueEstimator/blob/live-camera-monitor/results/peachtree-policy-benchmark.json)
+
 
 ## Publication
 
