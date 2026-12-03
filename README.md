@@ -1,6 +1,6 @@
 # Khush Bhavin Maru
 
-I’m a Master of Artificial Intelligence and Machine Learning student at Adelaide University. I build applied ML systems in Python and build evaluation into the workflow, from held-out benchmarks to browser demos and review tools.
+I’m a Master of Artificial Intelligence and Machine Learning student at Adelaide University. I build applied ML systems in Python, with held-out evaluations, interactive demos and tools for reviewing model outputs.
 
 ## Featured projects
 
@@ -12,15 +12,15 @@ Streams microphone audio through a FastAPI WebSocket to an environmental sound m
 
 ### Structured Invoice Extraction and Review · OCR with human review
 
-Trace invoice fields to the source page, correct values and approve JSON or CSV exports. The full-record benchmark uses fictional invoices. Separate tests on real invoices measure amount extraction.
+Trace invoice fields to the source page, correct values and approve JSON or CSV exports. The full-record benchmark uses fictional invoices. Separate experiments measure amount extraction on real invoices. A follow-up review replay on three real invoices is available in the [validation pull request](https://github.com/Khushx11/structured-invoice-extraction/pull/4).
 
 [Reviewer demo](https://github.com/Khushx11/structured-invoice-extraction#try-the-fictional-demo) · [External data and results](https://github.com/Khushx11/structured-invoice-extraction/blob/main/docs/external-data.md) · [Browser and export checks](https://github.com/Khushx11/structured-invoice-extraction/actions/workflows/checks.yml)
 
-### Disaster Image Classifier · Multimodal evaluation across disasters
+### Traffic Signal Queue Estimator · Fixed-camera vehicle tracking
 
-Compares text, image and fusion models on CrisisMMD. In a follow-up that held out seven disaster events in turn, the fixed late-fusion baseline achieved **0.7651 mean event macro-F1**.
+Estimates lane-level queues from fixed-camera video and surfaces uncertain counts and occlusion. A separate Jackson Hole pilot returned six estimates on nine labelled samples from one lane. Each estimate undercounted by one vehicle, and the model abstained on the other three. Full-cycle accuracy remains open.
 
-[Demo](https://github.com/Khushx11/disaster-image-classifier#quick-demo) · [Unseen-event evaluation](https://github.com/Khushx11/disaster-image-classifier#unseen-event-evaluation) · [Evidence checks](https://github.com/Khushx11/disaster-image-classifier/actions/workflows/evidence.yml)
+[Local demo and setup](https://github.com/Khushx11/traffic-signal-queue-estimator#guided-replay) · [Held-out pilot and results](https://github.com/Khushx11/traffic-signal-queue-estimator/pull/2)
 
 ## Publication
 
@@ -33,4 +33,4 @@ Khush Maru (first author), Nevil Parekh, Hardik Patel, Vaishali Wadhe and Moinud
 - **Forecasting and data tools.** [Retail Discount Response](https://github.com/Khushx11/retail-discount-response) studies retrospective fashion sales forecasting. [DataInsightKit](https://github.com/Khushx11/datainsightkit-python) profiles CSV data and reports quality checks, distributions and correlations.
 - **Reliability and streaming ML.** [MNIST](https://github.com/Khushx11/mnist-classification-and-clustering) evaluates calibration and abstention under corruption. [NumCompute](https://github.com/Khushx11/numcompute-penguins-streaming) tests a streaming workflow on Palmer Penguins.
 - **Text and handwriting.** [Twitter Sentiment Analysis](https://github.com/Khushx11/twitter-sentiment-analysis) compares TweetEval classifiers. [Handwritten Inventory Digitiser](https://github.com/Khushx11/handwritten-inventory-digitiser) connects recognition results to source cells for review.
-- **Video research prototype.** [Traffic Signal Queue Estimator](https://github.com/Khushx11/traffic-signal-queue-estimator) exposes uncertainty in fixed-camera vehicle tracking. The FHWA pilot revealed detection gaps, and real queue-count accuracy remains unverified.
+- **Multimodal disaster analysis.** [Disaster Image Classifier](https://github.com/Khushx11/disaster-image-classifier) compares image, text and fusion models on CrisisMMD. The fixed late-fusion baseline scored **0.7651 mean macro-F1** across seven held-out disaster events.
