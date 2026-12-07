@@ -22,6 +22,18 @@ Uses YOLO and ByteTrack to estimate queues across camera views and detect waitin
 
 [Live Monitor demo and setup](https://github.com/Khushx11/TrafficSignalQueueEstimator/tree/live-camera-monitor#live-monitor) · [Captioned replay demo](https://github.com/Khushx11/TrafficSignalQueueEstimator#guided-replay) · [Policy results](https://github.com/Khushx11/TrafficSignalQueueEstimator/blob/live-camera-monitor/results/peachtree-policy-benchmark.json)
 
+### Social Media Inbox Sorter · Local review and handover
+
+Import posts, work through a prioritised queue, capture decisions and notes, and export reviewed records as CSV or XLSX. The refreshed logistic regression checkpoint achieved **62.27% macro recall** on the official 12,284-post TweetEval test split. Six external cohorts are reported separately. Urgency detection and independent cross-platform validation remain open.
+
+[Project](https://github.com/Khushx11/SocialMediaInboxSorter) · [Mobile review](https://github.com/Khushx11/SocialMediaInboxSorter/blob/main/docs/screenshots/mobile-review.png) · [Benchmark](https://github.com/Khushx11/SocialMediaInboxSorter/tree/main/research/benchmark)
+
+### SheetProof · Source-linked handwritten stocktake review
+
+Review a batch of stocktake sheets, check each SKU and quantity against its source crop, and reconcile totals before exporting approved records. The optional recogniser reached **86.1% exact row accuracy** on 72 clean writer-held-out composite rows. Accuracy on natural stocktake photographs remains unverified.
+
+[Project and walkthrough](https://github.com/Khushx11/SheetProof#demo) · [Current review workspace](https://github.com/Khushx11/SheetProof/blob/main/docs/demo/current-review.png) · [Evaluation](https://github.com/Khushx11/SheetProof#evaluation)
+
 ## Publication
 
 **Sonic Aid** · *IOSR Journal of Engineering*, vol. 15, issue 6, series 1, pp. 1–5, June 2025. [Read the paper](https://iosrjen.org/Papers/vol15_issue6/A15060105.pdf)
@@ -32,5 +44,4 @@ Khush Maru (first author), Nevil Parekh, Hardik Patel, Vaishali Wadhe and Moinud
 
 - **Forecasting and data tools.** [Retail Discount Response](https://github.com/Khushx11/RetailDiscountResponse) studies retrospective fashion sales forecasting. [DataInsightKit](https://github.com/Khushx11/DataInsightKit) profiles CSV data and exports quality checks, distributions and correlations.
 - **Reliability and streaming ML.** [MNIST](https://github.com/Khushx11/MNISTClassificationAndClustering) evaluates calibration and abstention under corruption. [NumCompute](https://github.com/Khushx11/NumComputePenguinsStreaming) adds a test-then-train Palmer Penguins workflow to the original group project.
-- **Text and handwriting.** [Twitter Sentiment Analysis](https://github.com/Khushx11/TwitterSentimentAnalysis) compares TweetEval classifiers. [SheetProof](https://github.com/Khushx11/HandwrittenInventoryDigitiser) reviews handwritten counts across stocktake sheets and links each record to its source cells. Its optional recogniser reached **86.1% exact row accuracy** on 72 clean writer-held-out composite rows.
 - **Multimodal disaster analysis.** [Disaster Image Classifier](https://github.com/Khushx11/DisasterImageClassifier) compares image, text and fusion models on CrisisMMD. The fixed late-fusion baseline scored **0.7651 mean macro-F1** across seven held-out disaster events.
