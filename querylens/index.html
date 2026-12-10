@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>QueryLens · Benchmark preview</title>
+<link rel="stylesheet" href="../site.css"></head><body><main data-project="QueryLens">
+<header><p class="eyebrow">Text to SQL · Research preview</p><h1>QueryLens</h1>
+<p class="intro">Inspect what changes when a SQL assistant asks people to clarify an ambiguous request.</p>
+<a href="../">All hosted projects</a></header>
+<section class="panel"><h2>Clarification on synthetic PostgreSQL data</h2>
+<p>Direct defaults matched 17 of 150 ambiguous reference queries. The same workflow matched 150 of 150 when supplied with prewritten choices.</p>
+<p>The prewritten choices measure resolution with the intended interpretation supplied. Live-user performance remains unmeasured.</p></section>
+<section class="panel"><h2>External SQLite evidence</h2>
+<p>The local Qwen2.5-Coder model used table, column and key metadata. The BIRD prompt included published hints. The table reports measured scope separately from the total split size.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Model benchmark results">
+<table><thead><tr><th>Dataset</th><th>Evaluated / split</th><th>Accepted SQL</th><th>Executed / scored</th><th>Strict matches</th><th>Rules matches</th></tr></thead>
+<tbody><tr><th scope='row'>BIRD Dev</th><td>128/1,534</td><td>124/128</td><td>62/122</td><td>22/128</td><td>1/128</td></tr><tr><th scope='row'>Spider 1.0 Dev</th><td>128/1,034</td><td>128/128</td><td>97/126</td><td>57/128</td><td>7/128</td></tr></tbody></table></div>
+<p>This preview displays recorded benchmark evidence. SQL generation and the PostgreSQL workspace run separately.</p>
+</section></main></body></html>
