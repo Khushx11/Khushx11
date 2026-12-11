@@ -2,6 +2,26 @@
 
 I’m a Master of Artificial Intelligence and Machine Learning student at Adelaide University (Australia). I build applied ML systems in Python, from model evaluation to browser workspaces where a reviewer can inspect predictions and source evidence.
 
+<!-- hosted-project-site -->
+## Hosted projects
+
+[Portfolio index](https://khushx11.github.io/Khushx11/)
+
+- [DataInsightKit](https://khushx11.github.io/DataInsightKit/) · Browser demo
+- [Social Media Inbox Sorter](https://khushx11.github.io/SocialMediaInboxSorter/) · Recorded workflow
+- [SonicAid](https://khushx11.github.io/SonicAid/) · Research preview
+- [Reliable Handwriting Classification](https://khushx11.github.io/MNISTClassificationAndClustering/) · Research preview
+- [Retail Discount Response](https://khushx11.github.io/RetailDiscountResponse/) · Recorded dashboard
+- [CrisisLens](https://khushx11.github.io/DisasterImageClassifier/) · Research preview
+- [NumCompute Penguins Streaming](https://khushx11.github.io/NumComputePenguinsStreaming/) · Research preview
+- [Structured Invoice Extraction](https://khushx11.github.io/StructuredInvoiceExtraction/) · Recorded workflow
+- [SheetProof](https://khushx11.github.io/SheetProof/) · Recorded workflow
+- [Traffic Signal Queue Estimator](https://khushx11.github.io/TrafficSignalQueueEstimator/) · Research preview
+- [QueryLens](https://khushx11.github.io/Khushx11/querylens/) · Research preview
+- [Silver Spares](https://khushx11.github.io/Khushx11/silver-spares/) · Browser prototype
+- [Geospatial Traverse](https://khushx11.github.io/Khushx11/geospatial-traverse/) · Research preview
+<!-- /hosted-project-site -->
+
 ## Featured projects
 
 ### SonicAid · Real-time sound classification
