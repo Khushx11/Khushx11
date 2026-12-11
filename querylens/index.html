@@ -4,6 +4,19 @@
 <header><p class="eyebrow">Text to SQL · Research preview</p><h1>QueryLens</h1>
 <p class="intro">Inspect what changes when a SQL assistant asks people to clarify an ambiguous request.</p>
 <a href="../">All hosted projects</a></header>
+<section class="panel"><h2>Try a clarification</h2>
+<p>This browser demo uses ten synthetic orders. It shows the SQL shape and computes the corresponding totals locally.</p>
+<button id="start-replay" type="button">Ask which region performed best</button>
+<form id="clarify" hidden><fieldset><legend>Resolve the analysis</legend>
+<label for="metric">Performance measure</label><select required id="metric" name="metric">
+<option value="">Choose a measure</option><option value="amount">Revenue in USD</option><option value="count">Number of orders</option></select>
+<label for="period">Time window</label><select required id="period" name="period">
+<option value="">Choose a quarter</option><option value="q3">Q3 2025</option><option value="q4">Q4 2025</option></select>
+<button type="submit">Run the sample</button></fieldset></form>
+<p id="demo-status" role="status"></p>
+<div id="demo-result" hidden><table aria-label="Sample query results"><thead><tr><th>Region</th><th>Metric</th></tr></thead><tbody id="demo-table"></tbody></table>
+<details><summary>SQL and bound parameters</summary><pre id="demo-sql"></pre><code id="demo-bindings"></code></details></div>
+</section><script src="../querylens-demo.js" defer></script>
 <section class="panel"><h2>Clarification on synthetic PostgreSQL data</h2>
 <p>Direct defaults matched 17 of 150 ambiguous reference queries. The same workflow matched 150 of 150 when supplied with prewritten choices.</p>
 <p>The prewritten choices measure resolution with the intended interpretation supplied. Live-user performance remains unmeasured.</p></section>
