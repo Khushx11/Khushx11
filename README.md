@@ -5,21 +5,21 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 <!-- hosted-project-site -->
 ## Hosted projects
 
-[Portfolio index](https://khushx11.github.io/Khushx11/)
+[Portfolio index](https://khushx11-portfolio.vercel.app/)
 
-- [DataInsightKit](https://khushx11.github.io/DataInsightKit/) · Browser demo
-- [Social Media Inbox Sorter](https://khushx11.github.io/SocialMediaInboxSorter/) · Recorded workflow
-- [SonicAid](https://khushx11.github.io/SonicAid/) · Research preview
-- [Reliable Handwriting Classification](https://khushx11.github.io/MNISTClassificationAndClustering/) · Research preview
-- [Retail Discount Response](https://khushx11.github.io/RetailDiscountResponse/) · Recorded dashboard
-- [CrisisLens](https://khushx11.github.io/DisasterImageClassifier/) · Research preview
-- [NumCompute Penguins Streaming](https://khushx11.github.io/NumComputePenguinsStreaming/) · Research preview
-- [Structured Invoice Extraction](https://khushx11.github.io/StructuredInvoiceExtraction/) · Recorded workflow
-- [SheetProof](https://khushx11.github.io/SheetProof/) · Recorded workflow
-- [Traffic Signal Queue Estimator](https://khushx11.github.io/TrafficSignalQueueEstimator/) · Research preview
-- [QueryLens](https://khushx11.github.io/Khushx11/querylens/) · Research preview
-- [Silver Spares](https://khushx11.github.io/Khushx11/silver-spares/) · Browser prototype
-- [Geospatial Traverse](https://khushx11.github.io/Khushx11/geospatial-traverse/) · Research preview
+- [DataInsightKit](https://khushx11-data-insight-kit.vercel.app/) · Browser demo
+- [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · Recorded workflow
+- [SonicAid](https://khushx11-sonic-aid.vercel.app/) · Research preview
+- [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Research preview
+- [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Recorded dashboard
+- [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Research preview
+- [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Research preview
+- [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Recorded workflow
+- [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Recorded workflow
+- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Research preview
+- [QueryLens](https://khushx11-query-lens.vercel.app/) · Interactive research preview
+- [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Browser prototype
+- [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Research preview
 <!-- /hosted-project-site -->
 
 ## Featured projects
