@@ -7,19 +7,19 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 
 [Portfolio index](https://khushx11-portfolio.vercel.app/)
 
-- [DataInsightKit](https://khushx11-data-insight-kit.vercel.app/) · Browser demo
-- [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · Recorded workflow
+- [DataInsightKit](https://khushx11-data-insight-kit.vercel.app/) · Live CSV profiler
+- [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · Interactive workspace · synthetic checkpoint
 - [SonicAid](https://khushx11-sonic-aid.vercel.app/) · Research preview
 - [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Research preview
-- [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Recorded dashboard
-- [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Research preview
-- [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Research preview
+- [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Original research dashboard · recorded evidence
+- [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Original research dashboard · recorded evaluation
+- [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Original experiment interface · recorded runs
 - [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Recorded workflow
 - [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Recorded workflow
-- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Research preview
+- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Original review workspace · replay and simulation
 - [QueryLens](https://khushx11-query-lens.vercel.app/) · Interactive research preview
-- [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Browser prototype
-- [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Research preview
+- [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Original storefront · portfolio prototype
+- [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Original traverse study
 <!-- /hosted-project-site -->
 
 ## Featured projects
