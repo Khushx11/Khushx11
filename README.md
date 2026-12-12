@@ -13,11 +13,11 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 - [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Research preview
 - [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Original research dashboard · recorded evidence
 - [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Original research dashboard · recorded evaluation
-- [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Original experiment interface · recorded runs
+- [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Live streaming experiments
 - [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Recorded workflow
 - [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Recorded workflow
-- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Original review workspace · replay and simulation
-- [QueryLens](https://khushx11-query-lens.vercel.app/) · Interactive research preview
+- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Review workspace · device camera and replay
+- [QueryLens](https://khushx11-query-lens.vercel.app/) · Live PostgreSQL analytics
 - [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Original storefront · portfolio prototype
 - [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Original traverse study
 <!-- /hosted-project-site -->
