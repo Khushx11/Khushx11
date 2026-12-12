@@ -9,13 +9,13 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 
 - [DataInsightKit](https://khushx11-data-insight-kit.vercel.app/) · Live CSV profiler
 - [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · Interactive workspace · synthetic checkpoint
-- [SonicAid](https://khushx11-sonic-aid.vercel.app/) · Research preview
-- [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Research preview
+- [SonicAid](https://khushx11-sonic-aid.vercel.app/) · ESC-10 sound classification demo
+- [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Interactive handwriting lab
 - [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Original research dashboard · recorded evidence
 - [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Original research dashboard · recorded evaluation
 - [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Live streaming experiments
 - [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Recorded workflow
-- [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Recorded workflow
+- [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Interactive stocktake review
 - [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Review workspace · device camera and replay
 - [QueryLens](https://khushx11-query-lens.vercel.app/) · Live PostgreSQL analytics
 - [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Original storefront · portfolio prototype
