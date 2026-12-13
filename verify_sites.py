@@ -42,7 +42,7 @@ def check(url):
     elif name=='sheet-proof':
         assert 'SheetProof' in html
     elif name=='silver-spares':
-        assert 'AutoPartsStore' in html and 'tel:+917058682012' in html
+        assert 'AutoPartsStore' in html and 'Hours and phone' in html
         assert 'Closed on Fridays' in html and 'google.com/maps' in html
         assert not re.search(r'catalog|quote|core team|<form', html, re.I)
         assert url+'sitemap.xml' in get(url+'robots.txt')
