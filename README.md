@@ -18,7 +18,7 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 - [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Interactive stocktake review
 - [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Vehicle detector · camera and replay
 - [QueryLens](https://khushx11-query-lens.vercel.app/) · Live PostgreSQL analytics
-- [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Original storefront · portfolio prototype
+- [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Local business website
 - [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Original traverse study
 <!-- /hosted-project-site -->
 
