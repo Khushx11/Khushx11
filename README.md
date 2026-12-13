@@ -11,8 +11,8 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 - [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · TweetEval sentiment classifier · server scoring
 - [SonicAid](https://khushx11-sonic-aid.vercel.app/) · ESC-10 sound classification demo
 - [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Interactive handwriting lab
-- [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Original research dashboard · recorded evidence
-- [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Original research dashboard · recorded evaluation
+- [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Two fitted models · interactive discount replay
+- [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Browser image and text inference · research subset
 - [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Live streaming experiments
 - [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Browser OCR · review and export
 - [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Interactive stocktake review
