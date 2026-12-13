@@ -8,15 +8,15 @@ I’m a Master of Artificial Intelligence and Machine Learning student at Adelai
 [Portfolio index](https://khushx11-portfolio.vercel.app/)
 
 - [DataInsightKit](https://khushx11-data-insight-kit.vercel.app/) · Live CSV profiler
-- [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · Interactive workspace · synthetic checkpoint
+- [Social Media Inbox Sorter](https://khushx11-social-media-inbox-sorter.vercel.app/) · TweetEval sentiment classifier · server scoring
 - [SonicAid](https://khushx11-sonic-aid.vercel.app/) · ESC-10 sound classification demo
 - [Reliable Handwriting Classification](https://khushx11-handwriting-classification.vercel.app/) · Interactive handwriting lab
 - [Retail Discount Response](https://khushx11-retail-discount-response.vercel.app/) · Original research dashboard · recorded evidence
 - [CrisisLens](https://khushx11-crisis-lens.vercel.app/) · Original research dashboard · recorded evaluation
 - [NumCompute Penguins Streaming](https://khushx11-penguins-streaming.vercel.app/) · Live streaming experiments
-- [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Recorded workflow
+- [Structured Invoice Extraction](https://khushx11-invoice-extraction.vercel.app/) · Browser OCR · review and export
 - [SheetProof](https://khushx11-sheet-proof.vercel.app/) · Interactive stocktake review
-- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Review workspace · device camera and replay
+- [Traffic Signal Queue Estimator](https://khushx11-traffic-queue.vercel.app/) · Vehicle detector · camera and replay
 - [QueryLens](https://khushx11-query-lens.vercel.app/) · Live PostgreSQL analytics
 - [Silver Spares](https://khushx11-silver-spares.vercel.app/) · Original storefront · portfolio prototype
 - [Geospatial Traverse](https://khushx11-geospatial-traverse.vercel.app/) · Original traverse study
@@ -42,9 +42,9 @@ Uses YOLO and ByteTrack to estimate queues across camera views and detect waitin
 
 [Live Monitor demo and setup](https://github.com/Khushx11/TrafficSignalQueueEstimator/tree/live-camera-monitor#live-monitor) · [Captioned replay demo](https://github.com/Khushx11/TrafficSignalQueueEstimator#guided-replay) · [Policy results](https://github.com/Khushx11/TrafficSignalQueueEstimator/blob/live-camera-monitor/results/peachtree-policy-benchmark.json)
 
-### Social Media Inbox Sorter · Local review and handover
+### Social Media Inbox Sorter · Review and handover
 
-Import posts, work through a prioritised queue, capture decisions and notes, and export reviewed records as CSV or XLSX. The refreshed logistic regression checkpoint achieved **62.27% macro recall** on the official 12,284-post TweetEval test split. Six external cohorts are reported separately. Urgency detection and independent cross-platform validation remain open.
+Import posts, work through a prioritised queue, capture decisions and notes, and export reviewed records as CSV or XLSX. The hosted logistic regression checkpoint achieved **62.35% macro recall** on the official 12,284-post TweetEval test split. Six external cohorts are reported separately. Urgency detection and independent cross-platform validation remain open.
 
 [Project](https://github.com/Khushx11/SocialMediaInboxSorter) · [Mobile review](https://github.com/Khushx11/SocialMediaInboxSorter/blob/main/docs/screenshots/mobile-review.png) · [Benchmark](https://github.com/Khushx11/SocialMediaInboxSorter/tree/main/research/benchmark)
 
